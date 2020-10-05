@@ -73,6 +73,52 @@ followedUserId- allow null: false
 
 Users Followed Table has a Many to Many relationship to Users Table
 
+## Users Following
+
+| Column Name | Data Type     | Specifics |
+| ---         | ---           | ---       |
+| id          | integer       | primary key, unique, non-nullable |
+| mainUserId  | integer       | non-nullable |
+| followingUserId | integer    | non-nullable |
+
+mainUserId- allow null: false
+
+followingUserId- allow null: false
+
+Users Following Table has a Many to Many relationship to Users Table
+
+## Followed Mediate
+
+| Column Name | Data Type     | Specifics |
+| ---         | ---           | ---       |
+| id          | integer       | primary key, unique, non-nullable |
+| url         | varchar       | unique, non-nullable |
+
+url- unique: true, non-nullable: false
+
+Followed Mediate Table is an intermediary table for the Many to Many relationship between Users Table and Users Followed
+
+## Following Mediate
+
+| Column Name | Data Type     | Specifics |
+| ---         | ---           | ---       |
+| id          | integer       | primary key, unique, non-nullable |
+| url         | varchar       | unique, non-nullable |
+
+url- unique: true, allow-null: false
+
+Following Mediate Table is an intermediary table for the Many to Many relationship between Users Table and Users Following
+
+## Daily Motivational Quote
+
+| Column Name | Data Type     | Specifics |
+| ---         | ---           | ---       |
+| id          | integer       | primary key, unique, non-nullable |
+| quote       | varchar       | unique, non-nullable |
+
+quote- unique: true, allow-null: false
+
+
 
 
  
