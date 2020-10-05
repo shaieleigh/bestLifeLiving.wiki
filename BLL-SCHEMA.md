@@ -1,6 +1,6 @@
 # [BLL SCHEMA](https://drawsql.app/appacademy/diagrams/bll/embed)
 
-![BLL SCHEMA](https://raw.githubusercontent.com/shaieleigh/First-Solo-Full-Stack-Project-Fumblr-aA-Week-16/master/fumblrSchema4.png)
+![BLL SCHEMA](https://raw.githubusercontent.com/shaieleigh/bestLifeLiving/master/wikiImages/bLLSchema.png)
 
 ## Users Table
 
