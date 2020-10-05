@@ -17,31 +17,31 @@ Best Life Living is an app to allow a user to have a virtual assistant, allowing
 - Will have a modal listing the next appointment and one to do list item
 - Upon log in and directed to dashboard an optional daily motivational quote will be displayed
 
-### List of Users following the User
+### List of Users following the User (10-09-2020 1/2 day)
 
 - Will have a list of other users following this user
 
-### List of Users the User is following
+### List of Users the User is following (10-12-2020 1/2 day)
 
 - Will have a list of other users that this user is following
 
-### List of Appointments
+### List of Appointments (10-12-2020 1/2 day)
 
 - Will list all appointments made ( to be made in a calendar in a future implementation )
 
-### List of To dos
+### List of To dos (10-13-2020 1/2 day)
 
 - Will list all To dos catagories/titles with a clickable modal to popup up with all the to dos of that title/catagory
 
-### An appointment setter and to do list maker form
+### An appointment setter and to do list maker form (10-13-2020 through 10-14-2020 1 1/2 day)
 
 - Will allow user to created appointments and to do lists
 
-### A search bar
+### A search bar (10-15-2020 1 day)
 
 - Will allow a user to search for other users
 
-### A general list of all users
+### A general list of all users (10-16-2020 1 day)
 
 - Will allow user to see a list of users and follow other users to build a community 
 - Will be able to visit these users but only see a 'pubic' dashboard listing only the general activity of user (when last active). This allows for users to check in on each other to see if they are doing ok.
