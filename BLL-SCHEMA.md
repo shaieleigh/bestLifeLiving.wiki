@@ -21,36 +21,60 @@ Users Table has a One to Many relationship with Appointments
 
 Users Table has a One to Many relationship with To Do Lists
 
-Users Table has a One to Many relationship with Users Following
+Users Table has a Many to Many relationship with Users Following
 
-Users Table has a One to Many relationship with Users Followed
+Users Table has a Many to Many relationship with Users Followed
 
-Users Table has a One to One relationship with Users Following
-
-Users Table has a One to One relationship with Users Followed
-
-## Blogs
+## Appointments
 
 | Column Name | Data Type     | Specifics |
 | ---         | ---           | ---       |
 | id          | integer       | primary key, unique, non-nullable |
-| title       | varchar       | nullable  |
-| blog        | text(for now) | non-nullable |
-| description | varchar       | nullable  |
-| mediaUrl    | varchar       | nullable  |
 | userId      | integer       | non-nullable |
-| blogType    | enum          | non-nullable |
-
-title- allow null:true
-
-blog- allow null:false
-
-description- allow:true
-
-mediaUrl- allow null:true
+| category    | varchar       | non-nullable  |
+| date        | date          | non-nullable |
 
 userId- references User Table's ID 
 
-blogType- allow null:false, enum: 'audio', 'video', 'image', 'quote', 'text', 'giphy'
+category- allow null: false
 
-Blog Table has a Many to One relationship with UsersTable
+date- allow null: false
+
+Appointments Table has a Many to One relationship with the Users Table
+
+## To Do List
+
+| Column Name | Data Type     | Specifics |
+| ---         | ---           | ---       |
+| id          | integer       | primary key, unique, non-nullable |
+| userId      | integer       | non-nullable |
+| category    | varchar       | non-nullable  |
+| item        | varchar       | non-nullable |
+
+userId- references User Table's ID
+
+category- allow null: false
+
+item- allow null: false
+
+To Do List Table has a Many to One relationship with Users Table
+
+## Users Followed
+
+| Column Name | Data Type     | Specifics |
+| ---         | ---           | ---       |
+| id          | integer       | primary key, unique, non-nullable |
+| mainUserId  | integer       | non-nullable |
+| followedUserId | integer    | non-nullable |
+
+mainUserId- allow null: false
+
+followedUserId- allow null: false
+
+Users Followed Table has a Many to Many relationship to Users Table
+
+
+
+ 
+
+
