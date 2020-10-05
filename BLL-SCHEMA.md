@@ -9,12 +9,25 @@
 | id          | integer   | primary key, unique, non-nullable |
 | email       | varchar   | unique, non-nullable |
 | hashedPassword | varchar | unique, non-nullable |
+| username    | varchar   | non-nullable |
 
 email- unique: true, allow null: false
 
 hashedPassword- unique: true, allow null: false
 
-Users Table has a One to Many relationship with Blog Table
+username- allow null: false
+
+Users Table has a One to Many relationship with Appointments
+
+Users Table has a One to Many relationship with To Do Lists
+
+Users Table has a One to Many relationship with Users Following
+
+Users Table has a One to Many relationship with Users Followed
+
+Users Table has a One to One relationship with Users Following
+
+Users Table has a One to One relationship with Users Followed
 
 ## Blogs
 
