@@ -1,0 +1,11 @@
+# **Welcome to the Best Life Living wiki!**
+
+### **An app dedicated to helping you live your best life!**
+
+***
+
+* #### 👉🏻 [MVP List](https://github.com/shaieleigh/First-Solo-Full-Stack-Project-Fumblr-aA-Week-16/wiki/Fumblr-Wiki-MVP-Page)
+* #### 📱 [Schema](https://github.com/shaieleigh/First-Solo-Full-Stack-Project-Fumblr-aA-Week-16/wiki/Schema)
+* #### 💻 [Sample State](https://github.com/shaieleigh/First-Solo-Full-Stack-Project-Fumblr-aA-Week-16/wiki/Sample-State)
+* #### 💽 [Back-end Routes](https://github.com/shaieleigh/First-Solo-Full-Stack-Project-Fumblr-aA-Week-16/wiki/Back-end-Routes)
+* #### 💾 [Front-end Routes](https://github.com/shaieleigh/First-Solo-Full-Stack-Project-Fumblr-aA-Week-16/wiki/Front-end-Routes)
