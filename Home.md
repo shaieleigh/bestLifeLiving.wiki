@@ -6,6 +6,6 @@
 
 * #### 👉🏻 [MVP List](https://github.com/shaieleigh/bestLifeLiving/wiki/BLL-MVP-LIST)
 * #### 📱 [Schema](https://github.com/shaieleigh/bestLifeLiving/wiki/BLL-SCHEMA)
-* #### 💻 [Sample State](https://github.com/shaieleigh/First-Solo-Full-Stack-Project-Fumblr-aA-Week-16/wiki/Sample-State)
+* #### 💻 [Sample State](https://github.com/shaieleigh/bestLifeLiving/wiki/BLL-SAMPLE-STATE)
 * #### 💽 [Back-end Routes](https://github.com/shaieleigh/First-Solo-Full-Stack-Project-Fumblr-aA-Week-16/wiki/Back-end-Routes)
 * #### 💾 [Front-end Routes](https://github.com/shaieleigh/First-Solo-Full-Stack-Project-Fumblr-aA-Week-16/wiki/Front-end-Routes)
