@@ -11,12 +11,10 @@
             * quote modal pop up
             * short list modal pop up link
             * list of users link
-            * list of followed by link
-            * list of following link
+            * list of friends link
         * list of users
         * list of quotes
-        * list of followed by
-        * list of following 
+        * list of friends
         * create an appointment/todo form
         * edit an apointment/todo form
 
@@ -43,9 +41,7 @@
 
     list of quotes
 
-* /followed
-
-* /following
+* /freinds
 
 * /todo/form
   
