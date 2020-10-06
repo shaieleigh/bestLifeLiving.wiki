@@ -32,13 +32,16 @@ Users Table has a Many to Many relationship with Users Followed
 | id          | integer       | primary key, unique, non-nullable |
 | userId      | integer       | non-nullable |
 | category    | varchar       | non-nullable  |
-| date        | date          | non-nullable |
+| date        | timestamp     | non-nullable |
+| time        | timestamp     | non-nullable |
 
 userId- references User Table's ID 
 
 category- allow null: false
 
 date- allow null: false
+
+time- allow null: false
 
 Appointments Table has a Many to One relationship with the Users Table
 
@@ -50,12 +53,18 @@ Appointments Table has a Many to One relationship with the Users Table
 | userId      | integer       | non-nullable |
 | category    | varchar       | non-nullable  |
 | item        | varchar       | non-nullable |
+| due date    | timestamp     | nullable |
+| is_complete | boolean       | non-nullable |
 
 userId- references User Table's ID
 
 category- allow null: false
 
 item- allow null: false
+
+due_date- allow null: true
+
+is_complete- allow null: false
 
 To Do List Table has a Many to One relationship with Users Table
 
