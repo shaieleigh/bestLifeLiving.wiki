@@ -15,11 +15,17 @@
                 * list of users link
                 * list of friends link
                 * start your day button to display a permanent modal of next appointment and next to do item
+        * public dashboard
+            * profile pic
+            * bio
+            * section with last active information and a button to link to email if not active for 3 days
+        * list of appointments
+        * list of to dos
         * list of users
         * list of quotes
         * list of friends
         * create an appointment/todo form
-        * edit an apointment/todo form
+        * edit an appointment/todo form
         * delete comfirmation modal
 
 
