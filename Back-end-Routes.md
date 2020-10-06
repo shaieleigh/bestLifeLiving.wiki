@@ -19,7 +19,7 @@
 
      Logs out a user
 
-## Appointments/Todo
+## APPOINTMENTS/TODOS
 
 * **_POST/_** _api/appointments
 
@@ -45,7 +45,7 @@
 
      Edits an appointments
 
-## Daily Motivational Quotes
+## DAILY MOTIVATIONAL QUOTES
 
 * **_GET/_** _api/quotes_
  
@@ -55,25 +55,25 @@
 
     Gets a quote
 
-## Users
+## USERS
 
 * **_GET/_** _api/users
 
      Gets a list of all users
 
-## Following
+## FOLLOWING
 
 * **_GET/_** _api/:id/usersfollowing_
 
      Gets a list of all the users the user is following
 
-## Followed
+## FOLLOWED
 
 * **_GET/_** _api/:id/usersfollowed_
 
     Gets a list of all the users following the user
 
-## Deleting To Dos and Appointments
+## DELETING TO DOS AND APPOINTMENTS
 
 * **_DELETE/_** _api/appointments/:appointmentId_
 
