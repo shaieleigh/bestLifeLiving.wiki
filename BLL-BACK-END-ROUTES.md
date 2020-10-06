@@ -3,7 +3,7 @@
 ## HOME
 * **_GET/_** 
 
-    Renders home/dashboard page or login/signup page
+    Splash/Landing page
 
 
 ## USER/SESSION 
