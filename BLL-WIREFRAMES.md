@@ -113,7 +113,7 @@
 
 ***
 
-LIST OF CONNECTED FRIENDS
+## LIST OF CONNECTED FRIENDS
 
 ![LIST OF CONNECTED FRIENDS](https://raw.githubusercontent.com/shaieleigh/bestLifeLiving/master/wikiImages/List%20of%20Connected%20Friends.png) 14
 
