@@ -3,20 +3,24 @@
   *   **APP**
         * Login/Signup/Splash 
         * Home/Dashboard
-            * Nav bar
-            * Create to do link
-            * Create appointment link 
-            * Edit a to do link
-            * Edit an appointment link
-            * quote modal pop up
-            * short list modal pop up link
-            * list of users link
-            * list of friends link
+            * Optional daily pop up motivational quote
+            * Daily Appointment Overview
+            * Mini To do Overview
+            * Side bar
+                * Create to do link
+                * Create appointment link 
+                * Edit a to do link
+                * Edit an appointment link
+                * short list modal pop up link
+                * list of users link
+                * list of friends link
+                * start your day button to display a permanent modal of next appointment and next to do item
         * list of users
         * list of quotes
         * list of friends
         * create an appointment/todo form
         * edit an apointment/todo form
+        * delete comfirmation modal
 
 
 # Routes
