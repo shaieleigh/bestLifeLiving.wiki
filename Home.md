@@ -1,6 +1,6 @@
 # **Welcome to the Best Life Living wiki!**
 
-### **An app dedicated to helping you live your best life!**
+### **Best Life Living - an app dedicated to helping you live your best life!**
 
 ***
 
