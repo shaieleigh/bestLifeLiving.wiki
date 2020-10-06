@@ -21,46 +21,46 @@ Best Life Living is an app to allow a user to have a virtual assistant, allowing
 
 ## MVP APPOINTMENTS/TO DO CRUD
 
-### List of Appointments (10-12-2020 1/2 day)
+### List of Appointments (10-09-2020 1/2 day)
 
 - Will list all appointments made ( to be made in a calendar in a future implementation )
 
-### List of To dos (10-13-2020 1/2 day)
+### List of To dos (10-10-2020 1/2 day)
 
 - Will list all To dos catagories/titles with a clickable modal to popup up with all the to dos of that title/catagory
 
-### An appointment setter and to do list form (10-13-2020 through 10-14-2020 1 1/2 day)
+### An appointment setter and to do list form (10-10-2020 through 10-12-2020 1 1/2 day)
 
 - Will allow user to created appointments and to do lists
 
-### Edit an appointment ( 1/2 day)
+### Edit an appointment (10-12-20 1/2 day)
 
 - Will allow a user to edit an appointment
 
-### Edit an to do ( 1/2 day)
+### Edit an to do (10-13-20 1/2 day)
 
 - Will allow a user to edit an to do
 
-### Delete Confirmation (1/2 day)
+### Delete Confirmation (10-13-20 1/2 day)
 
 - Will allow a user to confirm deletion
 
 ## MVP USER COMMUNITY - allows users to stay in touch and check in on each other
 
-### A search bar (10-15-2020 1 day)
+### A search bar (10-14-2020 1 day)
 
 - Will allow a user to search for other users
 
-### A general list of all users (10-16-2020 1 day)
+### A general list of all users (10-15-2020 1 day)
 
 - Will allow user to see a list of users and follow other users to build a community 
 - Will be able to visit these users but only see a 'pubic' dashboard listing only the general activity of user (when last active). This allows for users to check in on each other to see if they are doing ok.
 
-### List of Users following the User (10-09-2020 1/2 day)
+### List of Users following the User (10-06-2020 1/2 day)
 
 - Will have a list of other users following this user
 
-### List of Users the User is following (10-12-2020 1/2 day)
+### List of Users the User is following (10-16-2020 1/2 day)
 
 - Will have a list of other users that this user is following
 
