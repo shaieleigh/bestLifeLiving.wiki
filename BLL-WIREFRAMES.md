@@ -1,3 +1,17 @@
+## LOG IN
+
+![LOG IN](https://raw.githubusercontent.com/shaieleigh/bestLifeLiving/master/wikiImages/Log%20in.png) 1
+
+
+***
+
+## SIGN UP
+
+![SIGN UP](https://raw.githubusercontent.com/shaieleigh/bestLifeLiving/master/wikiImages/Sign%20up.png) 1
+
+
+***
+
 ## DASHBOARD
 
 ![DASHBOARD](https://raw.githubusercontent.com/shaieleigh/bestLifeLiving/master/wikiImages/Dashboard.png) 1
@@ -99,18 +113,12 @@
 
 ***
 
-LIST OF FOLLOWERS PAGE
+LIST OF CONNECTED FRIENDS
 
-![LIST OF FOLLOWERS](https://raw.githubusercontent.com/shaieleigh/bestLifeLiving/master/wikiImages/List%20of%20Followers.png) 14
-
-
-***
-
-## LIST OF FOLLOWING PAGE
-
-
-![LIST OF FOLLOWING](https://raw.githubusercontent.com/shaieleigh/bestLifeLiving/master/wikiImages/List%20of%20Following.png) 15
+![LIST OF CONNECTED FRIENDS](https://raw.githubusercontent.com/shaieleigh/bestLifeLiving/master/wikiImages/List%20of%20Connected%20Friends.png) 14
 
 
 ***
+
+
 
