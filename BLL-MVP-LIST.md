@@ -4,6 +4,8 @@ Best Life Living is an app to allow a user to have a virtual assistant, allowing
 ### Wiki Planning (10/05/2020 1/2 day)
 ### Hosting on Heroku (10/06/2020 1/2 day)
 
+***
+
 ## MVP AUTH:
 
 ### Create account, login, logout, and demo user (10/06/2020 through 10/07/2020 1 day)
@@ -18,6 +20,8 @@ Best Life Living is an app to allow a user to have a virtual assistant, allowing
 - Will list the daily appointments and a small to do list
 - Will have a modal listing the next appointment and one to do list item
 - Upon log in and directed to dashboard an optional daily motivational quote will be displayed
+
+***
 
 ## MVP APPOINTMENTS/TO DO CRUD
 
@@ -45,6 +49,9 @@ Best Life Living is an app to allow a user to have a virtual assistant, allowing
 
 - Will allow a user to confirm deletion
 
+
+***
+
 ## MVP USER COMMUNITY - allows users to stay in touch and check in on each other
 
 ### A search bar (10-14-2020 1 day)
@@ -63,6 +70,8 @@ Best Life Living is an app to allow a user to have a virtual assistant, allowing
 ### List of Users the User is following (10-16-2020 1/2 day)
 
 - Will have a list of other users that this user is following
+
+***
 
 ## BONUS MVP:
 
