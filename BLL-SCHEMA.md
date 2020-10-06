@@ -1,6 +1,6 @@
 # [BLL SCHEMA](https://drawsql.app/appacademy/diagrams/bll/embed)
 
-![BLL SCHEMA](https://raw.githubusercontent.com/shaieleigh/bestLifeLiving/master/wikiImages/bLLSchema2.png)
+![BLL SCHEMA](https://raw.githubusercontent.com/shaieleigh/bestLifeLiving/master/wikiImages/bLLSchema1.png)
 
 ## Users Table
 
