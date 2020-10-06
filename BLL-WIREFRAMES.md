@@ -91,7 +91,7 @@
 
 ***
 
-## AFFIRM DELETION MODAL
+## CONFIRM DELETION MODAL
 
 
 ![AFFIRM DELETION MODAL](https://raw.githubusercontent.com/shaieleigh/bestLifeLiving/master/wikiImages/Affirm%20Deletion.png) 11
