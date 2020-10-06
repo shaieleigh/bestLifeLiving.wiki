@@ -4,6 +4,8 @@ Best Life Living is an app to allow a user to have a virtual assistant, allowing
 ### Wiki Planning (10/05/2020 1/2 day)
 ### Hosting on Heroku (10/06/2020 1/2 day)
 
+## MVP AUTH:
+
 ### Create account, login, logout, and demo user (10/06/2020 through 10/07/2020 1 day)
 
 - Users can sign up to create a new account, login, and logout on any page
@@ -17,13 +19,7 @@ Best Life Living is an app to allow a user to have a virtual assistant, allowing
 - Will have a modal listing the next appointment and one to do list item
 - Upon log in and directed to dashboard an optional daily motivational quote will be displayed
 
-### List of Users following the User (10-09-2020 1/2 day)
-
-- Will have a list of other users following this user
-
-### List of Users the User is following (10-12-2020 1/2 day)
-
-- Will have a list of other users that this user is following
+## MVP APPOINTMENTS/TO DO CRUD
 
 ### List of Appointments (10-12-2020 1/2 day)
 
@@ -33,9 +29,23 @@ Best Life Living is an app to allow a user to have a virtual assistant, allowing
 
 - Will list all To dos catagories/titles with a clickable modal to popup up with all the to dos of that title/catagory
 
-### An appointment setter and to do list maker form (10-13-2020 through 10-14-2020 1 1/2 day)
+### An appointment setter and to do list form (10-13-2020 through 10-14-2020 1 1/2 day)
 
 - Will allow user to created appointments and to do lists
+
+### Edit an appointment ( 1/2 day)
+
+- Will allow a user to edit an appointment
+
+### Edit an to do ( 1/2 day)
+
+- Will allow a user to edit an to do
+
+### Delete Confirmation (1/2 day)
+
+- Will allow a user to confirm deletion
+
+## MVP USER COMMUNITY - allows users to stay in touch and check in on each other
 
 ### A search bar (10-15-2020 1 day)
 
@@ -46,3 +56,16 @@ Best Life Living is an app to allow a user to have a virtual assistant, allowing
 - Will allow user to see a list of users and follow other users to build a community 
 - Will be able to visit these users but only see a 'pubic' dashboard listing only the general activity of user (when last active). This allows for users to check in on each other to see if they are doing ok.
 
+### List of Users following the User (10-09-2020 1/2 day)
+
+- Will have a list of other users following this user
+
+### List of Users the User is following (10-12-2020 1/2 day)
+
+- Will have a list of other users that this user is following
+
+## BONUS MVP:
+
+### Optional daily motivational or inspirational quote pop up modal
+
+- Will allow users to have a motivational or inspirational quote pop up on screen upon log in everyday
