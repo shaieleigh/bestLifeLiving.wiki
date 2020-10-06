@@ -31,34 +31,86 @@
 
      1 {  
           id: 1,
-          title: Wah Wah Wah,
-          blog: wah wah wah wah wah wah,
-          description: wah wah wah,
-          userId: 2,
-          blogType: text
+          quote: Life is like a box of chocolates          
        }
 
     2 {  
           id: 2,
-          title: Blah Blah,
-          blog: blah blah blah blah blah blah,
-          userId: 1,
-          blogType: text
+          quote: Hakuna matata.         
        }
 
     3 {  
           id: 3,
-          blog: wah blah wah blah wah blah,
-          description: blah wah blah wah,
-          userId: 1,
-          blogType: quote
+          quote: Do or do not. There is no try.
+       }
        
 
     4 {  
           id: 4,
-          blog: quack quack quack quack quack quack,
-          userId: 3,
-          blogType: audio
-          mediaUrl: https://soundcloud.com/492394043
+          quote: Every man dies, but not every man really lives.
+       }
+
+
+# Appointments
+
+     1 {  
+          id: 1,
+          userId: 2
+          category: doctor
+          date: 10/31/20
+          time: 2:45PM 
+          notes: checkup        
+       }
+
+    2 {  
+          id: 2,
+          userId: 2
+          category: spa day
+          date: 11/01/20
+          time: 11AM        
+       }
+
+# To Do List
+
+     1 {  
+          id: 1,
+          userId: 2
+          title: groceries
+          item: kefir, veggie chips, tp     
+       }
+
+    2 {  
+          id: 2,
+          userId: 2
+          title: check off list 
+          item: Rocky bath, appAcademy project, laundry      
+       }
+
+# Followed by:
+
+     1 {  
+          id: 2,
+          followedUserId: 1
+          url: heroku/bll/1    
+       }
+
+    2 {  
+          id: 2,
+          followedUserId: 3
+          url: heroku/bll/3    
+       }
+
+# Following:
+
+     1 {  
+          id: 2,
+          followingUserId: 1
+          url: heroku/bll/1    
+       }
+
+    2 {  
+          id: 2,
+          followingUserId: 3
+          url: heroku/bll/3    
        }
 
