@@ -21,29 +21,37 @@
 
 ## APPOINTMENTS/TODOS
 
-* **_POST/_** _api/appointments
+* **_POST/_** _api/appointments_
 
      Posts a new appointment
 
-* **_POST/_** _api/todos
+* **_POST/_** _api/todos_
 
      Posts a new to do
 
-* **_GET/_** _api/appointments
+* **_GET/_** _api/appointments_
 
      Gets all the appointments
 
-* **_GET/_** _api/todos
+* **_GET/_** _api/todos_
      
      Gets all the to dos
 
-* **_PATCH/_** _api/todo
+* **_PATCH/_** _api/todo_
 
      Edits a to do
 
-* **_PATCH/_** _api/appointments
+* **_PATCH/_** _api/appointments_
 
      Edits an appointments
+
+* **_DELETE/_** _api/appointments/:appointmentId_
+
+    destroys an appointment, permanent deletion 
+
+* **_DELETE/_** _api/todos/:todoId_
+
+    destroys an todo, permanent deletion
 
 ## DAILY MOTIVATIONAL QUOTES
 
@@ -57,31 +65,17 @@
 
 ## USERS
 
-* **_GET/_** _api/users
+* **_GET/_** _api/users_
 
      Gets a list of all users
 
-## FOLLOWING
+## CONNECTED FRIENDS
 
-* **_GET/_** _api/:id/usersfollowing_
+* **_GET/_** _api/:id/connectedfriends_
 
-     Gets a list of all the users the user is following
+     Gets a list of all the connected friends of the user
 
-## FOLLOWED
 
-* **_GET/_** _api/:id/usersfollowed_
-
-    Gets a list of all the users following the user
-
-## DELETING TO DOS AND APPOINTMENTS
-
-* **_DELETE/_** _api/appointments/:appointmentId_
-
-    destroys an appointment, permanent deletion 
-
-* **_DELETE/_** _api/todos/:todoId_
-
-    destroys an todo, permanent deletion 
 
 
 
