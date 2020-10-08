@@ -79,4 +79,6 @@ Best Life Living is an app to allow a user to have a virtual assistant, allowing
 
 - Will allow users to have a motivational or inspirational quote pop up on screen upon log in everyday
 
-### Optional info form for emergency contact or check in (full name, email, phone number, zipcode, address(all info optional to put in))
+### Optional info form for emergency contact or check in (full name, email, phone number, zipcode, address, emergency person contact(all info optional to put in))
+
+- Will allow users to option in emergency contact information so connected friends can check in on one another or even call for help (zipcode could help list police department and nearest hospital)
